@@ -1,15 +1,15 @@
 # La flota
 
-_Lo escribe el flujo **flota** (acción `estado`). Última revisión: 2026-12-08 02:14 UTC._
+_Lo escribe el flujo **flota** (acción `estado`). Última revisión: 2026-12-15 10:08 UTC._
 
 **1 tienda(s) detrás de su semilla** (⚠). Para ponerlas al día: Actions › flota › actualizar.
 
 | Tienda | Producto | Anillo | Repositorio | Semilla | Maestro vivo | Catálogo publicado | Actualización |
 |---|---|---|---|---|---|---|---|
-| [Laboratorio Digital (semilla)](https://tienda.laboratorio-digital.com) | Tienda Panel | semilla | 1.1.3 | 1.1.3 | 2026-10-04-2 | 2026-12-08 00:21 | — |
-| [Orgánico (semilla)](https://organico.laboratoriodigital-la.workers.dev) | Tienda Básica | semilla | 3.6.2 | 3.6.0 | 2026-10-03-1 | 2026-12-08 00:14 | — |
-| [Cinnamon Beauty](https://cinnamonbeauty.laboratoriodigital-la.workers.dev) | Tienda Básica | 1 | 3.6.2 | 3.6.0 | 2026-10-03-1 | 2026-12-08 00:14 | — |
-| [prueba1](https://prueba1.laboratorio-digital.com) | Tienda Panel | 2 | 1.1.2 ⚠ | 1.1.3 | 2026-10-04-2 | 2026-12-08 00:10 | — |
+| [Laboratorio Digital (semilla)](https://tienda.laboratorio-digital.com) | Tienda Panel | semilla | 1.1.3 | 1.1.3 | 2026-10-04-2 | 2026-12-15 08:21 | — |
+| [Orgánico (semilla)](https://organico.laboratoriodigital-la.workers.dev) | Tienda Básica | semilla | 3.6.2 | 3.6.0 | 2026-10-03-1 | 2026-12-14 21:00 | — |
+| [Cinnamon Beauty](https://cinnamonbeauty.laboratoriodigital-la.workers.dev) | Tienda Básica | 1 | 3.6.2 | 3.6.0 | 2026-10-03-1 | 2026-12-14 21:04 | — |
+| [prueba1](https://prueba1.laboratorio-digital.com) | Tienda Panel | 2 | 1.1.2 ⚠ | 1.1.3 | 2026-10-04-2 | 2026-12-15 08:07 | — |
 
 «Maestro vivo» es lo que contesta la tienda publicada (su `catalogo.json`); si no coincide con
 el repositorio, falta un montaje con la casilla del maestro.
